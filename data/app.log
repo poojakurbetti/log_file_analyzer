@@ -1,0 +1,5 @@
+2025-10-04 10:00:01 INFO User login successful: Alice
+2025-10-04 10:01:15 WARNING Password attempt failed: Bob
+2025-10-04 10:02:20 ERROR Database connection failed
+2025-10-04 10:03:30 INFO File uploaded: report.pdf
+2025-10-04 10:05:00 WARNING Password attempt failed: Charlie
